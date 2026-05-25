@@ -1,0 +1,270 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.layout-container {
+  min-height: 100vh;
+}
+
+.site-layout-content {
+  padding: 24px;
+  background: #f5f5f5;
+  min-height: 280px;
+}
+
+.stat-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.task-card {
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.task-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.task-card.todo {
+  border-left: 4px solid #d9d9d9;
+}
+
+.task-card.in_progress {
+  border-left: 4px solid #1890ff;
+}
+
+.task-card.pending_review {
+  border-left: 4px solid #faad14;
+}
+
+.task-card.completed {
+  border-left: 4px solid #52c41a;
+}
+
+.task-card.rejected {
+  border-left: 4px solid #ff4d4f;
+}
+
+.progress-container {
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+}
+
+.progress-container .ant-progress-text {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.timeline-container {
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+}
+
+.filter-section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+.intern-card {
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.intern-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.intern-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.intern-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.intern-stat-item .value {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.intern-stat-item .label {
+  font-size: 12px;
+  color: #999;
+}
+
+.task-detail-container {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.task-detail-header {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.task-detail-section {
+  margin-bottom: 24px;
+}
+
+.task-detail-section:last-child {
+  margin-bottom: 0;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.status-badge.todo {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.status-badge.in_progress {
+  background: #e6f7ff;
+  color: #1890ff;
+}
+
+.status-badge.pending_review {
+  background: #fffbe6;
+  color: #faad14;
+}
+
+.status-badge.completed {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+.status-badge.rejected {
+  background: #fff2f0;
+  color: #ff4d4f;
+}
+
+.priority-high {
+  color: #ff4d4f;
+}
+
+.priority-medium {
+  color: #faad14;
+}
+
+.priority-low {
+  color: #52c41a;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.submission-box {
+  margin-top: 24px;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.feedback-box {
+  margin-top: 16px;
+  padding: 16px;
+  background: #fff2f0;
+  border-radius: 8px;
+  border-left: 4px solid #ff4d4f;
+}
+
+.dashboard-stats {
+  margin-bottom: 24px;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.form-container {
+  max-width: 600px;
+}

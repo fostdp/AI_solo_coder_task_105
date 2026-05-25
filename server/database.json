@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "a7e03e50-f3c9-4582-a803-03e2ce5eb81c",
+      "username": "mentor1",
+      "password": "$2a$10$HYdOpTunEQ1bhIYAwF.5De6sVWw1tSxPmkPJtTqvZL00NVijI4QN.",
+      "name": "张导师",
+      "role": "mentor",
+      "email": "mentor1@example.com",
+      "createdAt": "2026-05-05T01:52:18.528Z",
+      "updatedAt": "2026-05-05T01:52:18.530Z"
+    },
+    {
+      "id": "70536511-2d18-43b7-a08d-2b6ea3c1b5b2",
+      "username": "intern1",
+      "password": "$2a$10$HYdOpTunEQ1bhIYAwF.5De6sVWw1tSxPmkPJtTqvZL00NVijI4QN.",
+      "name": "李实习生",
+      "role": "intern",
+      "email": "intern1@example.com",
+      "createdAt": "2026-05-05T01:52:18.530Z",
+      "updatedAt": "2026-05-05T01:52:18.530Z"
+    },
+    {
+      "id": "3d085664-0f0f-4e99-a48e-d54396cc0d3c",
+      "username": "intern2",
+      "password": "$2a$10$HYdOpTunEQ1bhIYAwF.5De6sVWw1tSxPmkPJtTqvZL00NVijI4QN.",
+      "name": "王实习生",
+      "role": "intern",
+      "email": "intern2@example.com",
+      "createdAt": "2026-05-05T01:52:18.530Z",
+      "updatedAt": "2026-05-05T01:52:18.530Z"
+    }
+  ],
+  "tasks": []
+}
